@@ -18,17 +18,6 @@ const experiences = [
     },
     {
         role: "Software Engineer",
-        company: "Dumroo.ai & Orfiq",
-        period: "2025",
-        type: "Remote",
-        impacts: [
-            "Built AI-powered EdTech platform features — RAG-based chat, automated lessons/quizzes, and semantic search",
-            "Developed responsive, high-performance interfaces with React, TypeScript, Tailwind CSS, and dark/light mode support",
-        ],
-        color: "#7C3AED",
-    },
-    {
-        role: "Software Engineer",
         company: "ModusETP",
         period: "Aug 2023 – Apr 2025",
         type: "Remote",

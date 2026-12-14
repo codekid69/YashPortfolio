@@ -52,26 +52,6 @@ const EXPERIENCES: Experience[] = [
         ],
     },
     {
-        role: "Full Stack Developer",
-        company: "Votewave Consultancy",
-        period: "May 2025 to Apr 2026",
-        type: "Freelance · Contract",
-        impacts: [
-            "Owned delivery of several client web platforms, from architecture and the full stack build to deployment, SEO and post-launch fixes",
-            "Built MERN and Next.js apps for clients, with custom dashboards, lead capture flows and the data layers behind them",
-        ],
-    },
-    {
-        role: "Software Engineer",
-        company: "Dumroo.ai & Orfiq",
-        period: "2025",
-        type: "Contract · Remote",
-        impacts: [
-            "Built AI features for an EdTech platform: RAG-based learning chat, automated lesson and quiz generation, and semantic search across course material",
-            "Built responsive interfaces in React, TypeScript and Tailwind, with dark and light themes for students using it every day",
-        ],
-    },
-    {
         role: "Software Engineer",
         company: "ModusETP",
         period: "Aug 2023 to Apr 2025",
