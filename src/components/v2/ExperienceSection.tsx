@@ -52,6 +52,16 @@ const EXPERIENCES: Experience[] = [
         ],
     },
     {
+        role: "Full Stack Developer",
+        company: "Votewave Consultancy",
+        period: "Apr 2025 to Mar 2026",
+        type: "Freelance · Contract",
+        impacts: [
+            "Owned delivery of several client web platforms, from architecture and the full stack build to deployment, SEO and post-launch fixes",
+            "Built MERN and Next.js apps for clients, with custom dashboards, lead capture flows and the data layers behind them",
+        ],
+    },
+    {
         role: "Software Engineer",
         company: "ModusETP",
         period: "Aug 2023 to Apr 2025",
